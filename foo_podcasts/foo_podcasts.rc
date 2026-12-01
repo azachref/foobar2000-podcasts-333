@@ -1,0 +1,16 @@
+#include <windows.h>
+#include "resource.h"
+
+IDD_PREFERENCES_PODCASTS DIALOGEX 0, 0, 332, 160
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "Podcasts Settings", IDC_STATIC, 7, 7, 318, 146
+    LTEXT           "Download folder:", IDC_STATIC, 16, 24, 90, 10
+    EDITTEXT        IDC_PREF_DOWNLOAD_DIR, 16, 36, 246, 14, ES_AUTOHSCROLL
+    PUSHBUTTON      "Browse...", IDC_PREF_BROWSE_BTN, 268, 35, 48, 15
+    CONTROL         "Auto-refresh followed podcasts on startup", IDC_PREF_AUTO_REFRESH, "Button", BS_AUTOCHECKBOX | WS_TABSTOP, 16, 62, 260, 12
+    CONTROL         "Prefer downloaded local file when playing", IDC_PREF_PREFER_LOCAL, "Button", BS_AUTOCHECKBOX | WS_TABSTOP, 16, 80, 260, 12
+    LTEXT           "Max episodes cached per feed:", IDC_STATIC, 16, 104, 120, 10
+    EDITTEXT        IDC_PREF_MAX_EPISODES, 140, 102, 50, 14, ES_AUTOHSCROLL | ES_NUMBER
+END
